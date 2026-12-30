@@ -1,22 +1,20 @@
 # smishing-slm-lab
 Detecção de SMS de golpe: classificador clássico × SLM com LoRA
 
-# smishing-slm-lab
-
 ## Pergunta do experimento
-É possível criar um SMS de golpe (smishing)?
+Um modelo de linguagem pequeno (SLM) ajustado com LoRA detecta SMS de golpe melhor que um classificador clássico e que o mesmo SLM sem ajuste, medido pelo F1 no mesmo conjunto de teste?
 
 ## Por que isso importa
-- Impedir que mensagens maliciosas cheguem ao usuário final;
-- Realizar uma classificação para impedir que mensagens não maliciosas sejam perdidas;
-- A partir disso, saber propiciar um cenário de mais segurança ao usuário final.
+- Verificar com o recall se conseguimos impedir que mensagens maliciosas cheguem ao usuário final;
+- Medir pela precisão se as mensagens bloqueadas eram mesmo golpes, para que mensagens legítimas não se percam;
+- Um modelo pequeno pode rodar no próprio celular, sem enviar as mensagens do usuário para um servidor, o que protege a privacidade.
 
 ## Dados
 SMS Spam Collection (UCI Machine Learning Repository).
 Licença: [preencher na Fase 1]
 
 ## Plano
-- [ ] Fase 0: preparar o projeto
+- [ X ] Fase 0: preparar o projeto
 - [ ] Fase 1: explorar os dados
 - [ ] Fase 2: dividir em treino, validação e teste
 - [ ] Fase 3: classificador clássico
