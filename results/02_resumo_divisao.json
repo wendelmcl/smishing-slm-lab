@@ -1,0 +1,23 @@
+{
+  "semente": 42,
+  "conjuntos": {
+    "treino": {
+      "mensagens": 3611,
+      "spam": 449,
+      "ham": 3162,
+      "sha256": "d55e1649e138952dc5bd21709e34958a10f2bc933ba7afb5f5cc5296c276eb29"
+    },
+    "validacao": {
+      "mensagens": 774,
+      "spam": 97,
+      "ham": 677,
+      "sha256": "7ad5919a76c270cad9b5ccdd647dd3e3d3fa0460115e2af582cc30b3b54a9943"
+    },
+    "teste": {
+      "mensagens": 774,
+      "spam": 96,
+      "ham": 678,
+      "sha256": "5deaa2b502823ae6f6c5deadc4e34f13465f5e293e8240cb4618b1dcf301358d"
+    }
+  }
+}

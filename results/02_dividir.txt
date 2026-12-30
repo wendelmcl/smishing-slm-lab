@@ -1,0 +1,11 @@
+Mensagens na base: 5574
+Duplicatas exatas: 403
+Mensagens unicas (apos normalizar): 5159
+Verificacao de vazamento: OK
+
+== Conjuntos ==
+treino      3611 mensagens | spam:  449 (12.4%)
+validacao    774 mensagens | spam:   97 (12.5%)
+teste        774 mensagens | spam:   96 (12.4%)
+
+Resumo salvo em results/02_resumo_divisao.json
