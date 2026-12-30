@@ -1,0 +1,19 @@
+100/774 mensagens (10 s)
+200/774 mensagens (20 s)
+300/774 mensagens (30 s)
+400/774 mensagens (40 s)
+500/774 mensagens (50 s)
+600/774 mensagens (61 s)
+700/774 mensagens (71 s)
+Tempo total: 78 s
+Respostas invalidas: 1 de 774
+
+== SLM baseline - validacao ==
+Acuracia : 0.837
+Precisao : 0.086
+Recall   : 0.031
+F1       : 0.045
+Golpes detectados : 3 | golpes que escaparam: 94
+Legitimas corretas: 645 | alarmes falsos: 32
+
+Previsoes salvas em results/04_previsoes_validacao_slm_baseline.csv

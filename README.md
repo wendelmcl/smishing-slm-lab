@@ -40,3 +40,16 @@ Os dados não são versionados: baixe o zip da página acima e descompacte em `d
 | Lugar | Libras (£), números britânicos (09…) | Reais, bancos e empresas brasileiras |
 
 Por causa dessa mudança de distribuição, é muito provável que o modelo classifique golpes brasileiros atuais como "legítimos", deixando-os passar: o recall cairia bastante. Nosso conjunto de teste não mostra esse problema porque vem da mesma base do treino (Reino Unido, 2011) e não contém nenhum golpe brasileiro.
+
+## Viés de Posição
+
+O modelo sem o treinamento está classificando as mensagens de acordo com a palavra que veio por último na instrução e não no conteúdo do SMS. Ele não aprendeu o que é um golpe, apenas segue o padrão da pergunta.
+
+Testamos duas instruções na validação, mudando só a ordem das opções:
+
+| Instrução termina com | Recall | Precisão |
+| --- | --- | --- |
+| "spam or ham" | 0,031 | 0,086 |
+| "ham or spam" | 1,000 | 0,125 |
+
+Com a mesma mensagem, a resposta muda conforme a última opção da instrução.

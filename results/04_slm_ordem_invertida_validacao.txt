@@ -1,0 +1,19 @@
+100/774 mensagens (14 s)
+200/774 mensagens (26 s)
+300/774 mensagens (38 s)
+400/774 mensagens (49 s)
+500/774 mensagens (61 s)
+600/774 mensagens (72 s)
+700/774 mensagens (84 s)
+Tempo total: 92 s
+Respostas invalidas: 0 de 774
+
+== SLM ordem_invertida - validacao ==
+Acuracia : 0.127
+Precisao : 0.125
+Recall   : 1.000
+F1       : 0.223
+Golpes detectados : 97 | golpes que escaparam: 0
+Legitimas corretas: 1 | alarmes falsos: 676
+
+Previsoes salvas em results/04_previsoes_validacao_slm_ordem_invertida.csv
