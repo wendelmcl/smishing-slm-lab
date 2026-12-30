@@ -181,3 +181,6 @@ cython_debug/
 .cursorindexingignore
 # Dados baixados (nao versionar)
 data/
+
+# Adaptadores LoRA treinados (nao versionar)
+adapters/

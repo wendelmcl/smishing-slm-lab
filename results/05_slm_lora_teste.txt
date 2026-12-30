@@ -1,0 +1,19 @@
+100/774 mensagens (11 s)
+200/774 mensagens (21 s)
+300/774 mensagens (32 s)
+400/774 mensagens (43 s)
+500/774 mensagens (54 s)
+600/774 mensagens (65 s)
+700/774 mensagens (76 s)
+Tempo total: 84 s
+Respostas invalidas: 0 de 774
+
+== SLM lora - teste ==
+Acuracia : 0.991
+Precisao : 0.978
+Recall   : 0.948
+F1       : 0.963
+Golpes detectados : 91 | golpes que escaparam: 5
+Legitimas corretas: 676 | alarmes falsos: 2
+
+Previsoes salvas em results/04_previsoes_teste_slm_lora.csv

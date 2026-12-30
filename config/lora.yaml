@@ -1,0 +1,28 @@
+# Ajuste fino LoRA do SmolLM2-360M para detectar SMS de golpe
+model: HuggingFaceTB/SmolLM2-360M-Instruct
+train: true
+data: data/sft
+adapter_path: adapters/lora
+fine_tune_type: lora
+seed: 42
+
+# Quanto e como treinar
+iters: 900            # ~1 passada pelos 3.611 exemplos (900 x 4)
+batch_size: 4         # exemplos por passo
+learning_rate: 1.0e-4
+mask_prompt: true     # a perda e calculada so na resposta (spam/ham)
+max_seq_length: 512
+grad_checkpoint: true # economiza memoria no M1
+
+# O tamanho dos "post-its"
+num_layers: 4
+lora_parameters:
+  rank: 8
+  scale: 20.0
+  dropout: 0.0
+
+# Acompanhamento
+steps_per_report: 10  # perda de treino a cada 10 passos
+steps_per_eval: 100   # perda de validacao a cada 100 passos
+val_batches: 25       # 25 x 4 = 100 exemplos de validacao por medicao
+save_every: 300
