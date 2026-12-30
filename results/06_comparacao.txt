@@ -1,0 +1,21 @@
+Conferencia: os 3 modelos foram avaliados nas mesmas 774 mensagens
+
+== Metricas no teste (classe positiva: spam) ==
+Modelo            Acuracia  Precisao  Recall     F1
+SLM sem treino       0.124     0.124   1.000  0.221
+Classico             0.964     1.000   0.708  0.829
+SLM com LoRA         0.991     0.978   0.948  0.963
+
+== Teste de McNemar (pares de modelos) ==
+SLM sem treino x SLM com LoRA: so SLM sem treino acertou = 5 | so SLM com LoRA acertou = 676 | p (Holm) = 7.2e-193 -> diferenca REAL
+SLM sem treino x Classico: so SLM sem treino acertou = 28 | so Classico acertou = 678 | p (Holm) = 1.4e-162 -> diferenca REAL
+Classico x SLM com LoRA: so Classico acertou = 2 | so SLM com LoRA acertou = 23 | p (Holm) = 1.9e-05 -> diferenca REAL
+
+== Golpes pegos so pelo SLM com LoRA (23), ate 5 ==
+- cmon babe, make me horny, *turn* me on! Txt me your fantasy now babe -) Im hot, sticky and need you now. All replies cost £1.50. 2 cancel send STOP
+- 18 days to Euro2004 kickoff! U will be kept informed of all the latest news and results daily. Unsubscribe send GET EURO STOP to 83222.
+- Hi babe its Jordan, how r u? Im home from abroad and lonely, text me back if u wanna chat xxSP visionsms.com Text stop to stopCost 150p 08712400603
+- Want 2 get laid tonight? Want real Dogging locations sent direct 2 ur Mob? Join the UK's largest Dogging Network by txting MOAN to 69888Nyt. ec2a. 31p.msg@150p
+- Dear Subscriber ur draw 4 £100 gift voucher will b entered on receipt of a correct ans. When was Elvis Presleys Birthday? TXT answer to 80062
+
+== Golpes pegos so pelo Classico (0) ==
