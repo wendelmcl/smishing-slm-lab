@@ -1,0 +1,52 @@
+== Tamanho da base ==
+Mensagens: 5574
+
+== Mensagens por classe ==
+rotulo
+ham     4827
+spam     747
+Name: count, dtype: int64
+rotulo
+ham     86.6
+spam    13.4
+Name: count, dtype: float64
+
+== Duplicatas ==
+Mensagens repetidas: 403
+rotulo
+ham     309
+spam     94
+Name: count, dtype: int64
+Textos com rotulos diferentes (conflitos): 0
+
+== Tamanho das mensagens (caracteres) ==
+         count   mean   std   min    25%    50%    75%    max
+rotulo                                                       
+ham     4827.0   71.0  58.0   2.0   33.0   52.0   93.0  910.0
+spam     747.0  139.0  29.0  13.0  133.0  149.0  157.0  223.0
+
+== Exemplos ==
+
+--- spam ---
+- Summers finally here! Fancy a chat or flirt with sexy singles in yr area? To get MATCHED up just reply SUMMER now. Free 2 Join. OptOut txt STOP Help08714742804
+- This is the 2nd time we have tried 2 contact u. U have won the 750 Pound prize. 2 claim is easy, call 08718726970 NOW! Only 10p per min. BT-national-rate 
+- Get ur 1st RINGTONE FREE NOW! Reply to this msg with TONE. Gr8 TOP 20 tones to your phone every week just £1.50 per wk 2 opt out send STOP 08452810071 16
+- Ur cash-balance is currently 500 pounds - to maximize ur cash-in now send GO to 86688 only 150p/msg. CC: 08718720201 PO BOX 114/14 TCR/W1
+- Last Chance! Claim ur £150 worth of discount vouchers today! Text SHOP to 85023 now! SavaMob, offers mobile! T Cs SavaMob POBOX84, M263UZ. £3.00 Sub. 16
+- You can stop further club tones by replying "STOP MIX" See my-tone.com/enjoy. html for terms. Club tones cost GBP4.50/week. MFL, PO Box 1146 MK45 2WT (2/3)
+- For ur chance to win a £250 cash every wk TXT: ACTION to 80608. T's&C's www.movietrivia.tv custcare 08712405022, 1x150p/wk
+- WIN a year supply of CDs 4 a store of ur choice worth £500 & enter our £100 Weekly draw txt MUSIC to 87066 Ts&Cs www.Ldew.com.subs16+1win150ppmx3
+- YOU HAVE WON! As a valued Vodafone customer our computer has picked YOU to win a £150 prize. To collect is easy. Just call 09061743386
+- sports fans - get the latest sports news str* 2 ur mobile 1 wk FREE PLUS a FREE TONE Txt SPORT ON to 8007 www.getzed.co.uk 0870141701216+ norm 4txt/120p 
+
+--- ham ---
+- Dear,Me at cherthala.in case u r coming cochin pls call bfore u start.i shall also reach accordingly.or tell me which day u r coming.tmorow i am engaged ans its holiday.
+- Ok. I only ask abt e movie. U wan ktv oso?
+- Convey my regards to him
+- Hi Jon, Pete here, Ive bin 2 Spain recently & hav sum dinero left, Bill said u or ur rents mayb interested in it, I hav 12,000pes, so around £48, tb, James.
+- I had askd u a question some hours before. Its answer
+- Jokin only lar... :-) depends on which phone my father can get lor...
+- Just seeing your missed call my dear brother. Do have a gr8 day.
+- His bday real is in april .
+- Wat happened to the cruise thing
+- I'm leaving my house now.
