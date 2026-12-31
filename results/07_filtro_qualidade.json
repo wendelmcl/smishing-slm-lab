@@ -1,0 +1,12 @@
+{
+  "antes": 494,
+  "removidos_longas": 15,
+  "removidos_vazamento": 17,
+  "removidos_loop": 9,
+  "removidos_total": 34,
+  "depois": 460,
+  "depois_por_classe": {
+    "ham": 242,
+    "spam": 218
+  }
+}

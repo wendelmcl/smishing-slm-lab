@@ -1,0 +1,19 @@
+100/774 mensagens (11 s)
+200/774 mensagens (21 s)
+300/774 mensagens (31 s)
+400/774 mensagens (42 s)
+500/774 mensagens (52 s)
+600/774 mensagens (63 s)
+700/774 mensagens (73 s)
+Tempo total: 81 s
+Respostas invalidas: 0 de 774
+
+== SLM syn - teste ==
+Acuracia : 0.972
+Precisao : 0.843
+Recall   : 0.948
+F1       : 0.892
+Golpes detectados : 91 | golpes que escaparam: 5
+Legitimas corretas: 661 | alarmes falsos: 17
+
+Previsoes salvas em results/04_previsoes_teste_slm_syn.csv

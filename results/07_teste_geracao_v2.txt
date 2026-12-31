@@ -1,0 +1,26 @@
+spam lote 1/1 (27 s)
+ham lote 1/1 (48 s)
+{
+  "modelo": "qwen3:4b",
+  "lotes_por_classe": 1,
+  "por_lote": 10,
+  "chamadas_com_falha": 0,
+  "gerados": 20,
+  "removidos_curtas": 0,
+  "removidos_copias_de_reais": 0,
+  "removidos_repetidas": 0,
+  "finais": 20,
+  "finais_por_classe": {
+    "spam": 10,
+    "ham": 10
+  },
+  "tempo_s": 49
+}
+
+Exemplos (3 de cada classe):
+[spam] Hello, you have won £500 from the National Lottery! Call 09061 234 567 to claim your prize.
+[spam] U won a £200 prize from the UK Lottery! Call 0906 123 456 to receive your cash payment.
+[spam] Hi, u have been selected for a £100 prize! Call 09061 789 012 for your cash reward.
+[ham] Hi Alex, can we meet at the coffee shop on Monday at 3pm? U need 2 bring u r phone & wallet. Text me when u r free.
+[ham] Hey Sam, I'm free Thursday 7pm at The Greenhouse. Let's do it there? I'll pick u up from the station. U have 2 pay for drinks?
+[ham] Hi Joe, can we meet for a drink at The Hive on Saturday? U r free? U need 2 bring ur ID & cash. Text me when u r free.

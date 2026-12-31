@@ -9,6 +9,8 @@ ARQUIVOS = {
     "SLM sem treino": "results/04_previsoes_teste_slm_ordem_invertida.csv",
     "Classico": "results/03_previsoes_teste_classico.csv",
     "SLM com LoRA": "results/04_previsoes_teste_slm_lora.csv",
+    "SLM SYN": "results/04_previsoes_teste_slm_syn.csv",
+    "SLM HYB": "results/04_previsoes_teste_slm_hyb.csv",
 }
 modelos = {nome: pd.read_csv(caminho) for nome, caminho in ARQUIVOS.items()}
 
@@ -16,7 +18,7 @@ modelos = {nome: pd.read_csv(caminho) for nome, caminho in ARQUIVOS.items()}
 verdade = modelos["Classico"]["rotulo"]
 for nome, df in modelos.items():
     assert df["rotulo"].equals(verdade), f"{nome}: rotulos diferentes do teste"
-print("Conferencia: os 3 modelos foram avaliados nas mesmas", len(verdade), "mensagens")
+print(f"Conferencia: os {len(modelos)} modelos foram avaliados nas mesmas", len(verdade), "mensagens")
 
 # 2. Tabela final de metricas.
 print("\n== Metricas no teste (classe positiva: spam) ==")

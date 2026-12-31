@@ -47,6 +47,20 @@ O ganho veio do recall: o SLM com LoRA deixou escapar 5 golpes, contra 28 do cl�
 
 Esse resultado vale para SMS em inglês, coletados no Reino Unido por volta de 2011. Para golpes brasileiros atuais, seria preciso avaliar o modelo com dados novos (veja Limitações).
 
+## Fase 7 (bônus): dados sintéticos
+
+Geramos 500 SMS em inglês com o qwen3:4b (Ollama), em 4 versões de prompt. Um filtro de qualidade removeu 40 deles (espaços reservados como `<name>`, repetições, descrições em vez de mensagens, trechos do prompt e loops), restando 460: 218 golpes e 242 legítimas. Nenhum era cópia exata de uma mensagem real.
+
+| Modelo | Treinado com | Precisão | Recall | F1 | Golpes que escaparam | Alarmes falsos |
+| --- | --- | --- | --- | --- | --- | --- |
+| SLM com LoRA | 3.611 SMS reais | 0,978 | 0,948 | 0,963 | 5 | 2 |
+| SLM SYN | 460 SMS sintéticos | 0,843 | 0,948 | 0,892 | 5 | 17 |
+| SLM HYB | 3.611 reais + 460 sintéticos | 0,989 | 0,958 | 0,974 | 4 | 1 |
+
+- **Só com sintéticos, o SLM aprendeu a tarefa**, mas gerou 17 alarmes falsos: nos sintéticos, 47% das mensagens eram golpes, contra 12,5% na base real. A diferença para o classificador clássico não é significativa (McNemar com Holm, p = 0,86); para o SLM treinado com dados reais, é (p = 0,0022).
+- **Somar os sintéticos aos reais não trouxe ganho comprovado:** o HYB e o SLM com LoRA tiveram previsões idênticas na validação e discordaram em só 2 mensagens do teste (p = 0,86).
+- **Dados reais continuam sendo a melhor fonte.** Os sintéticos são uma alternativa útil quando faltam dados reais, por exemplo para golpes brasileiros, desde que passem por um filtro de qualidade e tenham uma proporção de classes parecida com a do mundo real.
+
 ## Viés de posição
 
 O modelo sem o treinamento está classificando as mensagens de acordo com a palavra que veio por último na instrução e não no conteúdo do SMS. Ele não aprendeu o que é um golpe, apenas segue o padrão da pergunta.

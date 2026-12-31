@@ -1,0 +1,22 @@
+{
+  "antes": 494,
+  "removidos_longas": 15,
+  "removidos_vazamento": 17,
+  "removidos_loop": 9,
+  "removidos_total": 34,
+  "depois": 460,
+  "depois_por_classe": {
+    "ham": 242,
+    "spam": 218
+  }
+}
+
+Exemplos removidos (ate 8):
+[spam] Dear Sir or Madam, you have been selected for a £1000 prize in the National Lottery. Please contact the premium number 0
+[spam] This is a message from 0906 123456, a premium service number, to inform you that you have been selected for a free mobil
+[spam] A premium number 0906 555666 has sent this message to offer you a free mobile phone upgrade. Your details are required t
+[spam] We are a premium service provider with number 0906 333444. You have been selected for a free mobile as part of a promoti
+[spam] You have been selected for a free mobile phone upgrade offer through a premium number 0906 999888. To claim your reward,
+[spam] u need loan help? ur cv 2 check 2nd hand 2010 loan 0906123456 premium 40p for 24hr service
+[spam] ur debt 2 be sorted 100% free 24hr 0906123456 premium 40p call 2 ask 1st 2010 loan help
+[spam] u r late on 2nd hand loan 090.00123456 5 digit short code 2 get 24hr debt help 40p 2010

@@ -1,0 +1,26 @@
+spam lote 1/1 (31 s)
+ham lote 1/1 (40 s)
+{
+  "modelo": "qwen3:4b",
+  "lotes_por_classe": 1,
+  "por_lote": 10,
+  "chamadas_com_falha": 0,
+  "gerados": 20,
+  "removidos_curtas": 0,
+  "removidos_copias_de_reais": 0,
+  "removidos_repetidas": 0,
+  "finais": 20,
+  "finais_por_classe": {
+    "spam": 10,
+    "ham": 10
+  },
+  "tempo_s": 41
+}
+
+Exemplos (3 de cada classe):
+[spam] U won £1000! Call 123456 to claim. Premium rate. DON'T miss out!
+[spam] Hey u! Ur 2000 cash prize! Call 987654 now. 10p per min. URGENT!
+[spam] U got a £500 prize! Call 555123. Premium rate. TXT to claim. 20p/min
+[ham] U free 2 meet nxt wk? Im 2 u r place
+[ham] Hey, r u 2 meet 2nite? Im free 2 go out
+[ham] U ok? Im free 2 meet u soon 2

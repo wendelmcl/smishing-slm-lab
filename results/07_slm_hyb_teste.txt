@@ -1,0 +1,19 @@
+100/774 mensagens (10 s)
+200/774 mensagens (21 s)
+300/774 mensagens (31 s)
+400/774 mensagens (41 s)
+500/774 mensagens (51 s)
+600/774 mensagens (62 s)
+700/774 mensagens (72 s)
+Tempo total: 80 s
+Respostas invalidas: 0 de 774
+
+== SLM hyb - teste ==
+Acuracia : 0.994
+Precisao : 0.989
+Recall   : 0.958
+F1       : 0.974
+Golpes detectados : 92 | golpes que escaparam: 4
+Legitimas corretas: 677 | alarmes falsos: 1
+
+Previsoes salvas em results/04_previsoes_teste_slm_hyb.csv

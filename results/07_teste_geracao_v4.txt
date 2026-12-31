@@ -1,0 +1,32 @@
+spam lote 1/4 (23 s)
+spam lote 2/4 (30 s)
+spam lote 3/4 (42 s)
+spam lote 4/4 (56 s)
+ham lote 1/4 (63 s)
+ham lote 2/4 (74 s)
+ham lote 3/4 (79 s)
+ham lote 4/4 (90 s)
+{
+  "modelo": "qwen3:4b",
+  "lotes_por_classe": 4,
+  "por_lote": 5,
+  "chamadas_com_falha": 0,
+  "gerados": 40,
+  "removidos_curtas": 0,
+  "removidos_copias_de_reais": 0,
+  "removidos_repetidas": 0,
+  "finais": 40,
+  "finais_por_classe": {
+    "spam": 20,
+    "ham": 20
+  },
+  "tempo_s": 90
+}
+
+Exemplos (3 de cada classe):
+[spam] Your name is <name> and you have won £5000 from the UK Lottery. Call 0906123456 to claim your prize, this is a premium rate number and the cost is £1.20 per call.
+[spam] Dear Sir or Madam, you have been selected for a £1000 prize in the National Lottery. Please contact the premium number 0906123456 to complete your claim form, the fee for this service is £1.20 per call.
+[spam] Congratulations! You have won a cash prize of £2000 from the National Lottery. Call the premium number 0906123456 to claim your winnings, the cost of this call is £1.20 per call.
+[ham] Hi Alex, I'm meeting Sam at the café near the park this afternoon. See you there.
+[ham] Hey Sam, can we meet up tomorrow after work? I'll be at the library around 5pm.
+[ham] Hello Chris, I thought we could grab lunch at the pub after my meeting with the client.

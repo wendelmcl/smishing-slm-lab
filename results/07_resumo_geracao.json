@@ -1,0 +1,17 @@
+{
+  "modelo": "qwen3:4b",
+  "lotes_por_classe": 50,
+  "por_lote": 5,
+  "chamadas_com_falha": 0,
+  "gerados": 500,
+  "removidos_curtas": 0,
+  "removidos_marcadores": 2,
+  "removidos_copias_de_reais": 0,
+  "removidos_repetidas": 4,
+  "finais": 494,
+  "finais_por_classe": {
+    "spam": 248,
+    "ham": 246
+  },
+  "tempo_s": 1080
+}

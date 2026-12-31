@@ -1,0 +1,125 @@
+spam lote 1/50 (21 s)
+spam lote 2/50 (29 s)
+spam lote 3/50 (41 s)
+spam lote 4/50 (55 s)
+spam lote 5/50 (64 s)
+spam lote 6/50 (73 s)
+spam lote 7/50 (81 s)
+spam lote 8/50 (94 s)
+spam lote 9/50 (103 s)
+spam lote 10/50 (109 s)
+spam lote 11/50 (120 s)
+spam lote 12/50 (128 s)
+spam lote 13/50 (134 s)
+spam lote 14/50 (145 s)
+spam lote 15/50 (154 s)
+spam lote 16/50 (169 s)
+spam lote 17/50 (184 s)
+spam lote 18/50 (229 s)
+spam lote 19/50 (243 s)
+spam lote 20/50 (258 s)
+spam lote 21/50 (270 s)
+spam lote 22/50 (289 s)
+spam lote 23/50 (302 s)
+spam lote 24/50 (317 s)
+spam lote 25/50 (328 s)
+spam lote 26/50 (336 s)
+spam lote 27/50 (353 s)
+spam lote 28/50 (363 s)
+spam lote 29/50 (379 s)
+spam lote 30/50 (392 s)
+spam lote 31/50 (404 s)
+spam lote 32/50 (419 s)
+spam lote 33/50 (432 s)
+spam lote 34/50 (440 s)
+spam lote 35/50 (474 s)
+spam lote 36/50 (486 s)
+spam lote 37/50 (500 s)
+spam lote 38/50 (515 s)
+spam lote 39/50 (527 s)
+spam lote 40/50 (541 s)
+spam lote 41/50 (550 s)
+spam lote 42/50 (564 s)
+spam lote 43/50 (574 s)
+spam lote 44/50 (587 s)
+spam lote 45/50 (602 s)
+spam lote 46/50 (615 s)
+spam lote 47/50 (634 s)
+spam lote 48/50 (647 s)
+spam lote 49/50 (659 s)
+spam lote 50/50 (675 s)
+ham lote 1/50 (684 s)
+ham lote 2/50 (697 s)
+ham lote 3/50 (702 s)
+ham lote 4/50 (716 s)
+ham lote 5/50 (725 s)
+ham lote 6/50 (732 s)
+ham lote 7/50 (739 s)
+ham lote 8/50 (744 s)
+ham lote 9/50 (753 s)
+ham lote 10/50 (767 s)
+ham lote 11/50 (772 s)
+ham lote 12/50 (785 s)
+ham lote 13/50 (793 s)
+ham lote 14/50 (801 s)
+ham lote 15/50 (817 s)
+ham lote 16/50 (823 s)
+ham lote 17/50 (831 s)
+ham lote 18/50 (837 s)
+ham lote 19/50 (842 s)
+ham lote 20/50 (847 s)
+ham lote 21/50 (861 s)
+ham lote 22/50 (869 s)
+ham lote 23/50 (874 s)
+ham lote 24/50 (879 s)
+ham lote 25/50 (887 s)
+ham lote 26/50 (892 s)
+ham lote 27/50 (896 s)
+ham lote 28/50 (902 s)
+ham lote 29/50 (917 s)
+ham lote 30/50 (923 s)
+ham lote 31/50 (930 s)
+ham lote 32/50 (945 s)
+ham lote 33/50 (950 s)
+ham lote 34/50 (955 s)
+ham lote 35/50 (962 s)
+ham lote 36/50 (969 s)
+ham lote 37/50 (974 s)
+ham lote 38/50 (985 s)
+ham lote 39/50 (993 s)
+ham lote 40/50 (1000 s)
+ham lote 41/50 (1012 s)
+ham lote 42/50 (1020 s)
+ham lote 43/50 (1025 s)
+ham lote 44/50 (1032 s)
+ham lote 45/50 (1045 s)
+ham lote 46/50 (1052 s)
+ham lote 47/50 (1059 s)
+ham lote 48/50 (1064 s)
+ham lote 49/50 (1071 s)
+ham lote 50/50 (1080 s)
+{
+  "modelo": "qwen3:4b",
+  "lotes_por_classe": 50,
+  "por_lote": 5,
+  "chamadas_com_falha": 0,
+  "gerados": 500,
+  "removidos_curtas": 0,
+  "removidos_marcadores": 2,
+  "removidos_copias_de_reais": 0,
+  "removidos_repetidas": 4,
+  "finais": 494,
+  "finais_por_classe": {
+    "spam": 248,
+    "ham": 246
+  },
+  "tempo_s": 1080
+}
+
+Exemplos (3 de cada classe):
+[spam] Dear Sir or Madam, you have been selected for a £1000 prize in the National Lottery. Please contact the premium number 0906123456 to complete your claim form, the fee for this service is £1.20 per call.
+[spam] Congratulations! You have won a cash prize of £2000 from the National Lottery. Call the premium number 0906123456 to claim your winnings, the cost of this call is £1.20 per call.
+[spam] You have been selected as a lucky winner of £1500 from the National Lottery. Please call the premium number 0906123456 to claim your prize, the charge for this service is £1.20 per call.
+[ham] Hi Alex, I'm meeting Sam at the café near the park this afternoon. See you there.
+[ham] Hey Sam, can we meet up tomorrow after work? I'll be at the library around 5pm.
+[ham] Hello Chris, I thought we could grab lunch at the pub after my meeting with the client.
